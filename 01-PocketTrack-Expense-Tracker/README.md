@@ -12,17 +12,18 @@ A small full-stack expense tracker built with Express, MongoDB and vanilla JavaS
 3. Copy `.env.example` to `.env`.
 4. Update `MONGODB_URI` in `.env` with your own database connection.
 5. Run `npm run dev`.
-6. Open `http://localhost:3000`.
+6. Open `http://loca;host3000`.
 
 ## Environment variables
 - `PORT`: local server port.
 - `MONGODB_URI`: MongoDB connection string.
 
-**Security:** `.env` is ignored by Git. Never commit real passwords, tokens, or database credentials. Commit `.env.example` with placeholder values only.
+*Security:** `.env` is ignored by Git. Never commit real passwords, tokens, or database credentials. Commit `.env.example` with placeholder values only.
 
 ## Git practice
 - Initialize a Git repository and push it to a new GitHub repository.
 - Make a feature change and create a second commit.
 - Create a separate branch, make another change, and merge it.
 - Verify that `.env` is not tracked: run `git status --ignored`.
-- Dashboard feature practice
+Dashboard feature practice
+Welcome to PocketTrack Dashboard
