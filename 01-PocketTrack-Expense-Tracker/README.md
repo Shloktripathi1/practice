@@ -26,9 +26,8 @@ A small full-stack expense tracker built with Express, MongoDB and vanilla JavaS
 - Create a separate branch, make another change, and merge it.
 - Verify that `.env` is not tracked: run `git status --ignored`.
  HEAD
-- Dashboard feature practice
+- 
 Welcome to PocketTrack Expense Tracker
 
-Dashboard feature practice
-Welcome to PocketTrack Dashboard
+Dashboard feature practice 
 feature-conflict
