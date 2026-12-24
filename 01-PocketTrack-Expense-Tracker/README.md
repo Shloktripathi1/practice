@@ -31,3 +31,7 @@ Welcome to PocketTrack Expense Tracker
 
 Dashboard feature practice 
 feature-conflict
+## About PocketTrack
+
+This project helps users track their daily expenses.
+PR practice: Reviewing changes before merging.
